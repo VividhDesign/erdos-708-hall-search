@@ -1,0 +1,2 @@
+candidates(t) == independent knapsack enumeration for t = 2..140
+        5.47 real         5.43 user         0.03 sys

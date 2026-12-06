@@ -1,0 +1,1 @@
+n=6 graph=C6: best V=7

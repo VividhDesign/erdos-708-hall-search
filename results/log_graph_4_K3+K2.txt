@@ -1,0 +1,1 @@
+n=4 graph=K3+K2: best V=4

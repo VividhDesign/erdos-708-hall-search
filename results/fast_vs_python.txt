@@ -1,0 +1,1 @@
+t = 2..66: summary lines (every field but the time) identical: True; differing t: []; t with extra lines: Python [], C []

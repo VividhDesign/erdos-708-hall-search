@@ -1,0 +1,1 @@
+n=6 graph=K4: best V=6

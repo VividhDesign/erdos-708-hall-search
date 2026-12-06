@@ -1,0 +1,1 @@
+n=6 graph=2K3: best V=6

@@ -1,0 +1,1 @@
+real-data check: 600 (C, v) from the pair cliques at t = [95, 98, 101, 104, 107, 110]: filter == Python, block == Python, Bonferroni == Python, filter <= Bonferroni, and every bound <= the count in a window found by local search (514 of them with a bound >= t); smallest margin count - bound: 0 (t=95, |C u v|=2, filter 71, block 68, Bonferroni 71, window count 71)

@@ -1,0 +1,8 @@
+t= 95  cands  16957  ever-bad 16957  max|Bad|  254  points   287  pairs   56454  centers searched   204  survivors 1 (stopped at the first)  -> size-95 violator NOT excluded (survivor)  [1.5s]
+   survivor (center first, in the order found): [1311, 975, 1131, 1209, 930, 870, 945, 1015, 1290, 1110, 720, 715, 1248, 1230, 760, 1085, 900, 546, 765, 1295, 1120, 912, 969, 1116, 1044, 920, 884, 728, 420, 836, 1173, 1104, 855, 714, 693, 1240, 1012, 1160, 1080, 1275, 988, 819, 1305, 1300, 1276, 1218, 1200, 1188, 1100, 1050, 1035, 880, 630, 1302, 1196, 1105, 1040, 966, 952, 935, 798, 1309, 1292, 1287, 1265, 1254, 1235, 1232, 1197, 1190, 1144, 1122, 1071, 1064, 1045, 1008, 1001, 990, 910, 858, 792, 770, 660, 1288, 1260, 1224, 1170, 1155, 1140, 1092, 1020, 936, 924, 840, 780]
+   re-check in Python: clique by exact pair gaps True (union bounds off; they would give block bound 132, Bonferroni bound 217, largest filter bound along the order 220)
+t= 95  pair tests: bound edge 826225, bound non-edge 20259, known non-edge 123452, merged 31300
+t= 95  lb search: 297 nodes (depth up to 93), 0 candidates dropped by the block bound and 0 by the Bonferroni filter below the root, 0 at the root, 1 cliques of size t reached, 0 of them ruled out by the Bonferroni bound
+        2.12 real         2.02 user         0.05 sys
+            79773696  maximum resident set size
+            72679760  peak memory footprint

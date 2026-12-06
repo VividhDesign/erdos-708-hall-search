@@ -1,0 +1,1 @@
+n=6 graph=K23: best V=6

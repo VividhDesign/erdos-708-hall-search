@@ -1,0 +1,7 @@
+minb
+fu_ls
+pairgap.so
+*.so
+__pycache__/
+*.pyc
+.DS_Store

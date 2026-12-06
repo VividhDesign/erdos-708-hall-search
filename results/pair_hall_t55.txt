@@ -1,0 +1,1 @@
+t= 55  cands   1564  ever-bad  1564  max|Bad|  114  points  1140  pairs  103607  fallback    0  max clique  24 (L=357)  -> size-55 violator excluded  [154.5s]

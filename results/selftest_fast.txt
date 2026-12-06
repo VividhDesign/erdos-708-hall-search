@@ -1,0 +1,14 @@
+self-test 1: 300 random (pair, t, L): C gap == brute-force window minimum
+self-test 2, t=30: 300 random candidate pairs, C gap == numpy gap with and without the early stop (242 had G below the cap)
+self-test 2, t=45: 300 random candidate pairs, C gap == numpy gap with and without the early stop (213 had G below the cap)
+self-test 2, t=60: 300 random candidate pairs, C gap == numpy gap with and without the early stop (199 had G below the cap)
+self-test 3: 300 window min/max of S_a and 300 values of K = max |S_u n S_v n W|, C == brute force over every window position
+self-test 4, t=12: bounds agree with the exact gap on 300 random (pair, L) with both single gaps above L: 0 proved edges, 26 proved non-edges, 274 undecided
+self-test 4, t=30: bounds agree with the exact gap on 300 random (pair, L) with both single gaps above L: 0 proved edges, 261 proved non-edges, 39 undecided
+self-test 4, t=45: bounds agree with the exact gap on 300 random (pair, L) with both single gaps above L: 5 proved edges, 269 proved non-edges, 26 undecided
+self-test 4, t=60: bounds agree with the exact gap on 300 random (pair, L) with both single gaps above L: 3 proved edges, 287 proved non-edges, 10 undecided
+self-test 4, t=75: bounds agree with the exact gap on 300 random (pair, L) with both single gaps above L: 4 proved edges, 294 proved non-edges, 2 undecided
+self-test 5: 300 random graphs (up to 200 vertices), C clique search == networkx (207 with a clique above the given lower bound, each checked to be a clique)
+self-test 6: t = 2..40, C search == Python search (every count, the size of the largest clique and where it was found); each clique found in C re-checked with exact pair gaps
+self-test 7: 300 random sequences of up to 6 candidates: block bound and Bonferroni bound in C == Python, and <= the true window minimum, brute force over every window, for each of 881 prefixes (322 of them tight); Bonferroni filter bound in C == Python and <= the Bonferroni bound of the union in 881 cases (prefixes, and 300 random sets of divisors of 55440), equal to it in 877
+self-test 8: 300 random star graphs (up to 10 vertices, cliques of up to 4): the filtered search finds a survivor whenever a clique passes in every order, never when none passes in any order, and what it finds passes, at every node on its way ({'robust': 144, 'only some orders': 1, 'none': 155, 'found': 144, 'filter used': 41}; 'filter used': runs where the Bonferroni filter dropped a candidate below the root)
